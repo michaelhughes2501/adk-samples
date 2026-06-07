@@ -238,3 +238,7 @@ go/agents/sail-researcher/server
 .gradle/
 *.class
 local.properties
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
